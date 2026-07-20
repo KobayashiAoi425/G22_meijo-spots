@@ -1,0 +1,153 @@
+@charset "utf-8";
+
+.spot-title {
+    min-height: 310px;
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-align: center;
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.63), rgba(0, 0, 0, 0.22)), url("../images/hero.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+
+.spot-title .eyebrow {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.spot-title h1 {
+    margin-top: 10px;
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.35;
+}
+
+.spot-title p:last-child {
+    max-width: 760px;
+    margin-top: 16px;
+    font-weight: 700;
+}
+
+.spot-detail,
+.access-section {
+    width: 930px;
+    max-width: calc(100% - 48px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.spot-detail {
+    margin-top: 76px;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 42px;
+    align-items: center;
+}
+
+.spot-detail img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.12);
+}
+
+.spot-detail h2,
+.access-section h2 {
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1.45;
+}
+
+.spot-detail h2::after,
+.access-section h2::after {
+    content: "";
+    display: block;
+    width: 38px;
+    height: 3px;
+    margin-top: 14px;
+    background-color: #171717;
+}
+
+.spot-detail p,
+.access-section p {
+    margin-top: 22px;
+    color: #424242;
+}
+
+.spot-detail ul {
+    margin-top: 20px;
+}
+
+.spot-detail li {
+    position: relative;
+    padding-left: 20px;
+    color: #424242;
+}
+
+.spot-detail li + li {
+    margin-top: 10px;
+}
+
+.spot-detail li::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #c8272d;
+    position: absolute;
+    top: 12px;
+    left: 0;
+}
+
+.access-section {
+    margin-top: 76px;
+    padding: 44px 52px 52px;
+    background-color: #f7f7f4;
+    border-radius: 8px;
+}
+
+.access-section iframe {
+    display: block;
+    width: 100%;
+    height: 520px;
+    margin-top: 28px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+@media (max-width: 800px) {
+    .spot-title {
+        min-height: 280px;
+    }
+
+    .spot-title h1 {
+        font-size: 32px;
+    }
+
+    .spot-detail,
+    .access-section {
+        max-width: calc(100% - 36px);
+    }
+
+    .spot-detail {
+        margin-top: 52px;
+        grid-template-columns: 1fr;
+    }
+
+    .access-section {
+        margin-top: 52px;
+        padding: 30px 22px 28px;
+    }
+
+    .access-section iframe {
+        height: 360px;
+    }
+}
